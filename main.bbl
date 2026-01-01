@@ -1,0 +1,248 @@
+\begin{thebibliography}{10}
+
+\bibitem{cheng2020accqoc}
+\textbf{Jinglei Cheng}, Haoqing Deng, and Xuehai Qian.
+\newblock Accqoc: Accelerating quantum optimal control based pulse generation.
+\newblock In {\em 2020 ACM/IEEE 47th Annual International Symposium on Computer
+  Architecture (ISCA)}, pages 543--555. IEEE, 2020.
+
+\bibitem{liang2024napa}
+\textbf{Jinglei Cheng*}, Zhiding Liang*, Hang Ren, Hanrui Wang, Fei Hua, Zhixin
+  Song, Yongshan Ding, Frederic~T Chong, Song Han, Xuehai Qian, et~al.
+\newblock Napa: intermediate-level variational native-pulse ansatz for
+  variational quantum algorithms.
+\newblock {\em IEEE Transactions on Computer-Aided Design of Integrated
+  Circuits and Systems}, 2024.
+
+\bibitem{zhuo2018cse}
+Youwei Zhuo, \textbf{Jinglei Cheng}, Qinyi Luo, Jidong Zhai, Yanzhi Wang,
+  Zhongzhi Luan, and Xuehai Qian.
+\newblock Cse: Parallel finite state machines with convergence set enumeration.
+\newblock In {\em 2018 51st Annual IEEE/ACM International Symposium on
+  Microarchitecture (MICRO)}, pages 29--41. IEEE, 2018.
+
+\bibitem{zhu2024coqa}
+\textbf{Jinglei Cheng*}, Yuchen Zhu*, Yidong Zhou*, Yuwei Jin*, Boxi Li, Siyuan
+  Niu, and Zhiding Liang.
+\newblock Coqa: Blazing fast compiler optimizations for qaoa.
+\newblock {\em ICCAD 2024}, 2024.
+
+\bibitem{liang2023spacepulse}
+\textbf{Jinglei Cheng*}, Zhiding Liang*, Zhixin Song*, Hang Ren*, Tianyi Hao*,
+  Rui Yang*, Yiyu Shi, and Tongyang Li.
+\newblock Spacepulse: Combining parameterized pulses and contextual subspace
+  for more practical vqe.
+\newblock {\em DAC 2024}, 2024.
+
+\bibitem{wang2022quest}
+Hanrui Wang, Pengyu Liu, \textbf{Jinglei Cheng}, Zhiding Liang, Jiaqi Gu, Zirui
+  Li, Yongshan Ding, Weiwen Jiang, Yiyu Shi, Xuehai Qian, et~al.
+\newblock Quest: Graph transformer for quantum circuit reliability estimation.
+\newblock {\em ICCAD 2022}, 2022.
+
+\bibitem{liang2022variational}
+Zhiding Liang, Hanrui Wang, \textbf{Jinglei Cheng}, Yongshan Ding, Hang Ren,
+  Zhengqi Gao, Zhirui Hu, Duane~S Boning, Xuehai Qian, Song Han, et~al.
+\newblock Variational quantum pulse learning.
+\newblock In {\em 2022 IEEE International Conference on Quantum Computing and
+  Engineering (QCE)}, pages 556--565. IEEE, 2022.
+
+\bibitem{liang2022hybrid}
+Zhiding Liang, Zhixin Song, \textbf{Jinglei Cheng}, Zichang He, Ji~Liu, Hanrui
+  Wang, Ruiyang Qin, Yiru Wang, Song Han, Xuehai Qian, et~al.
+\newblock Hybrid gate-pulse model for variational quantum algorithms.
+\newblock In {\em 2023 Design Automation Conference (DAC)}, 2022.
+
+\bibitem{liang2024graph}
+Zhiding Liang, Gang Liu, Zheyuan Liu, \textbf{Jinglei Cheng}, Tianyi Hao,
+  Kecheng Liu, Hang Ren, Zhixin Song, Ji~Liu, Fanny Ye, et~al.
+\newblock Graph learning for parameter prediction of quantum approximate
+  optimization algorithm.
+\newblock {\em DAC 2024}, 2024.
+
+\bibitem{cheng2022topgen}
+\textbf{Jinglei Cheng}, Hanrui Wang, Zhiding Liang, Yiyu Shi, Song Han, and
+  Xuehai Qian.
+\newblock Topgen: Topology-aware bottom-up generator for variational quantum
+  circuits.
+\newblock {\em arXiv preprint arXiv:2210.08190}, 2022.
+
+\bibitem{cheng2023fidelity}
+\textbf{Jinglei Cheng}, Zhiding Liang, Rui Yang, Hang Ren, Yiyu Shi, Tongyang
+  Li, and Xuehai Qian.
+\newblock Fidelity estimator, randomized benchmarking and zne for quantum
+  pulses.
+\newblock {\em arXiv preprint arXiv:2305.12597}, 2023.
+
+\bibitem{cheng2024epoc}
+\textbf{Jinglei Cheng}, Yuchen Zhu, Yidong Zhou, Hang Ren, Zhixin Song, and
+  Zhiding Liang.
+\newblock Epoc: A novel pulse generation framework incorporating advanced
+  synthesis techniques for quantum circuits.
+\newblock {\em arXiv preprint arXiv:2405.03804}, 2024.
+
+\bibitem{qin2022improving}
+Ruiyang Qin, Zhiding Liang, \textbf{Jinglei Cheng}, Peter Kogge, and Yiyu Shi.
+\newblock Improving quantum classifier performance in nisq computers by voting
+  strategy from ensemble learning.
+\newblock {\em arXiv preprint arXiv:2210.01656}, 2022.
+
+\bibitem{liang2023towards}
+Zhiding Liang, \textbf{Jinglei Cheng}, Zhixin Song, Hang Ren, Rui Yang, Kecheng
+  Liu, Peter Kogge, Tongyang Li, Yongshan Ding, and Yiyu Shi.
+\newblock Towards advantages of parameterized quantum pulses.
+\newblock {\em arXiv preprint arXiv:2304.09253}, 2023.
+
+\bibitem{ning2017magneto}
+Keyu Ning, Houfang Liu, Zhenyi Ju, Chi Fang, Caihua Wan, \textbf{Jinglei
+  Cheng}, Xiao Liu, Linsen Li, Jiafeng Feng, Hongxiang Wei, et~al.
+\newblock Magneto-seebeck effect in magnetic tunnel junctions with
+  perpendicular anisotropy.
+\newblock {\em Aip Advances}, 7(1), 2017.
+
+\bibitem{liang2023unleashing}
+Zhiding Liang, \textbf{Jinglei Cheng}, Rui Yang, Hang Ren, Zhixin Song, Di~Wu,
+  Xuehai Qian, Tongyang Li, and Yiyu Shi.
+\newblock Unleashing the potential of llms for quantum computing: A study in
+  quantum architecture design.
+\newblock {\em arXiv preprint arXiv:2307.08191}, 2023.
+
+\bibitem{wang2023robuststate}
+Hanrui Wang, Yilian Liu, Pengyu Liu, Jiaqi Gu, Zirui Li, Zhiding Liang,
+  \textbf{Jinglei Cheng}, Yongshan Ding, Xuehai Qian, Yiyu Shi, et~al.
+\newblock Robuststate: Boosting fidelity of quantum state preparation via
+  noise-aware variational training.
+\newblock {\em arXiv preprint arXiv:2311.16035}, 2023.
+
+\bibitem{zhou2024quantum}
+Yidong Zhou, Jintai Chen, Weikang Li, \textbf{Jinglei Cheng}, Gopal Karemore,
+  Marinka Zitnik, Frederic Chong, Junyu Liu, Tianfan Fu, and Zhiding Liang.
+\newblock Quantum-machine-assisted drug discovery: Survey and perspective.
+\newblock {\em arXiv preprint arXiv:2408.13479}, 2024.
+
+\bibitem{liu2025ecdqc}
+Kecheng Liu, Yidong Zhou, Haochen Luo, Lingjun Xiong, Yuchen Zhu, Eilis Casey,
+  \textbf{Jinglei Cheng}, Samuel Yen-Chi Chen, and Zhiding Liang.
+\newblock Ecdqc: Efficient compilation for distributed quantum computing with
+  linear layout.
+\newblock In {\em 2025 IEEE International Symposium on Circuits and Systems
+  (ISCAS)}, pages 1--5. IEEE, 2025.
+
+\bibitem{wang2024grovergpt}
+Haoran Wang, Pingzhi Li, Min Chen, \textbf{Jinglei Cheng}, Junyu Liu, and
+  Tianlong Chen.
+\newblock Grovergpt: A large language model with 8 billion parameters for
+  quantum searching.
+\newblock {\em arXiv preprint arXiv:2501.00135}, 2024.
+
+\bibitem{tu2025towards}
+Yue Tu, Mark Dubynskyi, Mohammadhossein Mohammadisiahroudi, Ekaterina
+  Riashchentceva, \textbf{Jinglei Cheng}, Dmitry Ryashchentsev, Tam{\'a}s
+  Terlaky, and Junyu Liu.
+\newblock Towards identifying possible fault-tolerant advantage of quantum
+  linear system algorithms in terms of space, time and energy.
+\newblock {\em arXiv preprint arXiv:2502.11239}, 2025.
+
+\bibitem{zhu2025hardware}
+Yuchen Zhu, \textbf{Jinglei Cheng}, Boxi Li, Kecheng Liu, Yidong Zhou, Hanrui
+  Wang, Yufei Ding, and Zhiding Liang.
+\newblock Hardware-aware calibration protocol for quantum computers.
+\newblock In {\em Proceedings of the 52nd Annual International Symposium on
+  Computer Architecture (ISCA)}, pages 241--256, 2025.
+
+\bibitem{cheng2025scalable}
+\textbf{Jinglei Cheng}, Ruilin Zhou, Yuhang Gan, Chen Qian, and Junyu Liu.
+\newblock Scalable community detection using quantum hamiltonian descent and
+  qubo formulation.
+\newblock In {\em 2025 62nd ACM/IEEE Design Automation Conference (DAC)}, pages
+  1--7. IEEE, 2025.
+
+\bibitem{cheng2025epoc}
+\textbf{Jinglei Cheng}, Yuchen Zhu, Yidong Zhou, Hang Ren, Zhixin Song, and
+  Zhiding Liang.
+\newblock Epoc: An efficient pulse generation framework with advanced synthesis
+  for quantum circuits.
+\newblock In {\em 2025 62nd ACM/IEEE Design Automation Conference (DAC)}, pages
+  1--7. IEEE, 2025.
+
+\bibitem{zhou2025eddqc}
+Yidong Zhou, Kecheng Liu, Haochen Luo, Lingjun Xiong, Yuchen Zhu, Eilis Casey,
+  \textbf{Jinglei Cheng}, Samuel Yen-Chi Chen, and Zhiding Liang.
+\newblock Eddqc: Enhanced dynamical distributing quantum compilation.
+\newblock {\em IEEE Transactions on Very Large Scale Integration (VLSI)
+  Systems}, 2025.
+
+\bibitem{coelho2025advancing}
+Raquel Coelho, Roy Pea, Christian Schunn, \textbf{Jinglei Cheng}, and Junyu
+  Liu.
+\newblock Advancing quantum information science pre-college education: The case
+  for learning sciences collaboration.
+\newblock In {\em 2025 IEEE International Conference on Quantum Computing and
+  Engineering (QCE)}, volume~3, pages 11--22. IEEE, 2025.
+
+\bibitem{chen2025grovergpt2}
+Min Chen, \textbf{Jinglei Cheng}, Pingzhi Li, Haoran Wang, Tianlong Chen, and
+  Junyu Liu.
+\newblock Grovergpt-2: Simulating grover's algorithm via chain-of-thought
+  reasoning and quantum-native tokenization.
+\newblock {\em arXiv preprint arXiv:2505.04880}, 2025.
+
+\bibitem{zhou2025optimizing}
+Ruilin Zhou, \textbf{Jinglei Cheng}, Yuhang Gan, Junyu Liu, and Chen Qian.
+\newblock Optimizing compilation for distributed quantum computing via
+  clustering and annealing.
+\newblock {\em arXiv preprint arXiv:2508.15267}, 2025.
+
+\bibitem{zhu2024leveraging}
+Yuchen Zhu, \textbf{Jinglei Cheng}, Boxi Li, Yidong Zhou, Yufei Ding, and
+  Zhiding Liang.
+\newblock Leveraging hardware power through optimal pulse profiling for each
+  qubit pair.
+\newblock {\em arXiv preprint arXiv:2411.19308}, 2024.
+
+\bibitem{li2024stabilizer}
+Yuqing Li, \textbf{Jinglei Cheng}, Xulong Tang, Youtao Zhang, Frederic~T Chong,
+  and Junyu Liu.
+\newblock The stabilizer bootstrap of quantum machine learning with up to 10000
+  qubits.
+\newblock {\em arXiv preprint arXiv:2412.11356}, 2024.
+
+\bibitem{cheng2024qhd}
+\textbf{Jinglei Cheng}, Ruilin Zhou, Yuhang Gan, Chen Qian, and Junyu Liu.
+\newblock Quantum hamiltonian descent for graph partition.
+\newblock {\em arXiv preprint arXiv:2411.14696}, 2024.
+
+\bibitem{alipanah2025bosonic}
+Hirad Alipanah, Yu~Gan, \textbf{Jinglei Cheng}, Peyman Givi, Juan
+  Jos{\'e}~Mendoza Arenas, Mujeeb~R Malik, Brian~J McDermott, and Junyu Liu.
+\newblock Bosonic quantum computing in computational fluid dynamics.
+\newblock In {\em Division of Fluid Dynamics Annual Meeting 2025}, 2025.
+
+\bibitem{gan2025provably}
+Yu~Gan, Hirad Alipanah, \textbf{Jinglei Cheng}, Zeguan Wu, Guangyi Li,
+  Juan~Jos{\'e} Mendoza-Arenas, Peyman Givi, Mujeeb~R Malik, Brian~J McDermott,
+  and Junyu Liu.
+\newblock Provably efficient quantum algorithms for solving nonlinear
+  differential equations using multiple bosonic modes coupled with qubits.
+\newblock {\em arXiv preprint arXiv:2511.09939}, 2025.
+
+\bibitem{gan2025quantum}
+Yu~Gan, Mohadeseh Azari, Nitish~Kumar Chandra, Xin Jin, \textbf{Jinglei Cheng},
+  Kaushik~P Seshadreesan, and Junyu Liu.
+\newblock Quantum repeaters enhanced by vacuum beam guides.
+\newblock {\em arXiv preprint arXiv:2504.13397}, 2025.
+
+\bibitem{chaudhary2024qihd}
+Shreya Chaudhary, \textbf{Jinglei Cheng}, Samuel Kushnir, Jiaqi Leng, Pengyu
+  Liu, Yuxiang Peng, Hanrui Wang, and Xiaodi Wu.
+\newblock Quantum-inspired hamiltonian descent for mixed-integer quadratic
+  programming.
+\newblock In {\em NeurIPS Workshop on GPU-Accelerated and Scalable
+  Optimization}, 2024.
+
+\bibitem{cheng2024codesign}
+\textbf{Jinglei Cheng}.
+\newblock {\em Co-Design of Quantum Software and Hardware}.
+\newblock PhD thesis, Purdue University, 2024.
+
+\end{thebibliography}
